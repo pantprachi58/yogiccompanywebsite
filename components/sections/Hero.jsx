@@ -10,18 +10,22 @@ import BackgroundVideo from "@/components/ui/BackgroundVideo";
 
 const slides = [
   {
+    video: "/video/1.mp4",
+    poster: "/images/hero/hero-video-poster.jpg",
     lead: "Awakening Human Consciousness Through",
     accent: "Breath & Stillness",
     text: "Recover from anxiety, panic, and chronic stress through personalized Pranayama & traditional Yogic Science.",
     cta: { label: "Explore Programs", href: "/programs" },
   },
   {
+    image: "/images/hero/banner2.png",
     lead: "Breathing. Postures.",
     accent: "Rejuvenation",
     text: "A holistic practice that blends yoga, breathwork and relaxation to restore balance in body, mind and breath.",
     cta: { label: "Join a Class", href: "/classes" },
   },
   {
+    image: "/images/hero/banner3.png",
     lead: "Breathe. Live.",
     accent: "Love",
     text: "Your mind doesn't need another app. It needs the right practice — and a guide who knows you.",
@@ -35,13 +39,10 @@ export default function Hero() {
       <h1 className="visually-hidden">
         Yogic Company — breathing, postures and rejuvenation
       </h1>
-      <div className="yc-hero__media" aria-hidden="true">
-        <BackgroundVideo src="/video/1.mp4" poster="/images/hero/hero-namaste.jpg" />
-      </div>
       <Swiper
         modules={[Autoplay, EffectFade, Navigation]}
         effect="fade"
-        fadeEffect={{ crossFade: true }}
+        fadeEffect={{ crossFade: false }}
         loop
         speed={900}
         autoplay={{ delay: 6500, disableOnInteraction: false }}
@@ -52,6 +53,14 @@ export default function Hero() {
         {slides.map((slide) => (
           <SwiperSlide key={slide.accent}>
             <div className="yc-hero__slide">
+              <div className="yc-hero__media" aria-hidden="true">
+                {slide.video ? (
+                  <BackgroundVideo src={slide.video} poster={slide.poster} />
+                ) : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={slide.image} alt="" />
+                )}
+              </div>
               <div className="yc-container">
                 <div className="yc-hero__content">
                   <span className="yc-eyebrow" style={{ color: "var(--yc-tint)" }}>

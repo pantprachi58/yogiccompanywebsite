@@ -423,9 +423,13 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Hero ---------- */
 .yc-hero { position: relative; background: var(--yc-primary); }
-.yc-hero__slide { position: relative; min-height: clamp(520px, 88vh, 860px); display: flex; align-items: center; }
+.yc-hero__slide { position: relative; flex: 1 1 auto; min-height: clamp(520px, 88vh, 860px); display: flex; align-items: center; }
+/* Every slide stretches to the tallest one so no slide's media falls short and
+   exposes the slide layered beneath it. */
+.yc-hero .swiper-slide { display: flex; height: auto; }
 .yc-hero__media { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
-.yc-hero__media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.yc-hero__media video,
+.yc-hero__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .yc-hero__media::after {
   content: "";
   position: absolute;
