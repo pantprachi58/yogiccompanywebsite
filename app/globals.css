@@ -210,7 +210,8 @@ img { max-width: 100%; height: auto; }
 .yc-textlink:hover svg { transform: translateX(4px); }
 
 /* ---------- Section heading ---------- */
-.yc-heading { max-width: 46rem; }
+/* .yc-heading { max-width: 46rem; } */
+.yc-heading { max-width: 52rem; }
 .yc-heading--center { margin-inline: auto; text-align: center; }
 .yc-heading__title { margin-bottom: 0.75rem; }
 .yc-heading__text { margin-bottom: 0; }

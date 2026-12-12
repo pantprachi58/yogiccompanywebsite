@@ -6,7 +6,7 @@ import { packages, PAYMENT_LINK } from "@/lib/content/packages";
 
 export default function PackagesSection({
   eyebrow = "Programs & Pricing",
-  title = "Start with a 30-minute call. Then choose how you want to pay.",
+  title = "Begin with a 30-minute consultation. Then choose the path that suits you.",
   text = "Our guided program runs for a minimum of 3 months, because real change in anxiety, sleep and mood needs steady practice.",
   background = "yc-bg-cream-light",
 }) {
