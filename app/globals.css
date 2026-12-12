@@ -1787,3 +1787,11 @@ img { max-width: 100%; height: auto; }
   color: var(--yc-secondary);
 }
 .yc-issue-card__title { font-size: 1.3rem; margin: 0.75rem 0 0.6rem; line-height: 1.25; }
+/* ---------- Clear the fixed header on inner pages + mobile sizing ---------- */
+.yc-pagehead { padding-top: calc(var(--yc-header-h) + clamp(2rem, 5vw, 3.5rem)); }
+@media (max-width: 575.98px) {
+  :root { --yc-header-h: 72px; }
+  .yc-logo__mark { height: 58px; }
+  .yc-pagehead__title { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .yc-pagehead .yc-lead { font-size: 1rem; }
+}
