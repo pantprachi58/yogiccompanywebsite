@@ -2,6 +2,7 @@ import Hero from "@/components/sections/Hero";
 import AboutIntro from "@/components/sections/AboutIntro";
 import CaseStudyBand from "@/components/sections/CaseStudyBand";
 import ProgramsSection from "@/components/sections/ProgramsSection";
+import PackagesSection from "@/components/sections/PackagesSection";
 import ClassesSection from "@/components/sections/ClassesSection";
 import ConditionsSection from "@/components/sections/ConditionsSection";
 import SeriesSection from "@/components/sections/SeriesSection";
@@ -26,6 +27,7 @@ export default function HomePage() {
       <AboutIntro />
       <CaseStudyBand />
       <ProgramsSection />
+      <PackagesSection />
 
       <section className="yc-sutra-section">
         <div className="yc-container">

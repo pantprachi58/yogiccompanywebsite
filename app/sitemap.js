@@ -28,6 +28,7 @@ export default function sitemap() {
     page("/sutras", 0.8),
     page("/meditation", 0.8),
     page("/gallery", 0.6),
+    page("/packages", 0.8),
     page("/faq", 0.6),
     page("/contact", 0.8),
     page("/book", 0.7),
