@@ -85,6 +85,14 @@ const organizationJsonLd = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${newsreader.variable} ${albert.variable}`}>
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4NCBFTZ"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body>
         <a className="yc-skip-link" href="#main">
           Skip to content
